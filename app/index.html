@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Black Friday Beacon — Real deals, checked today</title>
+  <meta name="description" content="A Black Friday and Cyber Monday deal finder: 28 real deals from Amazon, Best Buy, Walmart and Target, each with its sale price, usual price, discount, store link and check time — plus an honest verdict on whether it is really a deal.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Black Friday <span class="beacon">Beacon</span></h1>
+      <p class="tagline">Real Black Friday and Cyber Monday deals, checked by hand — with an honest verdict on every one.</p>
+      <p class="sale-line"><span id="sale-window">Black Friday 27 Nov – Cyber Monday 30 Nov 2026</span> · All prices checked <strong id="checked-day">28 Nov 2026</strong></p>
+    </div>
+  </header>
+
+  <section class="top-picks" aria-label="Top picks">
+    <div class="wrap">
+      <h2>Top 3 picks today</h2>
+      <ol id="top-picks"></ol>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="wrap">
+      <input type="search" id="search" placeholder="Search deals — try “airpods” or “tv”" aria-label="Search deals">
+      <select id="category" aria-label="Filter by category">
+        <option value="all">All categories</option>
+      </select>
+      <select id="store" aria-label="Filter by store">
+        <option value="all">All stores</option>
+      </select>
+      <select id="signal" aria-label="Filter by verdict">
+        <option value="all">Any verdict</option>
+        <option value="new-low">New low</option>
+        <option value="strong">Strong deal</option>
+        <option value="routine">Routine sale</option>
+      </select>
+      <select id="min-discount" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <select id="sort" aria-label="Sort deals">
+        <option value="best">Best deals first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="saved">Most dollars saved</option>
+        <option value="price-low">Lowest price</option>
+        <option value="price-high">Highest price</option>
+      </select>
+      <button type="button" id="clear-filters">Clear filters</button>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="stats">
+      <div class="stat"><strong id="stat-count">28</strong>deals tracked</div>
+      <div class="stat"><strong id="stat-best">-68%</strong>biggest discount</div>
+      <div class="stat"><strong id="stat-stores">4</strong>stores compared</div>
+    </div>
+    <p class="result-count" id="result-count">Showing all 28 deals</p>
+    <div class="deal-grid" id="deal-grid"></div>
+
+    <section class="method" aria-label="How deals are checked">
+      <h2>How we check a deal</h2>
+      <p>Every deal on this page was found and checked on 28 November 2026: the price was read at the named store, or in a deals roundup that names the store. Each card shows when it was checked and where the price was read.</p>
+      <p><strong>New low</strong> means the lowest price seen for that product. <strong>Strong deal</strong> means a genuinely good price. <strong>Routine sale</strong> means a normal, recurring sale price — worth knowing before you buy. Where a store's “was” price looks inflated, the verdict says so.</p>
+      <p>Prices change fast during Black Friday weekend. Always confirm the final price at the store before you buy.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Black Friday Beacon — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart or Target. Store links open the product at that store.
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
